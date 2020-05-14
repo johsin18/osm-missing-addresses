@@ -140,3 +140,22 @@ dmypy.json
 # Cython debug symbols
 cython_debug/
 
+.idea/inspectionProfiles/
+.idea/pycrunch-vars-window-jetbrains.xml
+.idea/pycrunch-window-jetbrains.xml
+places/Leonberg/200205_Adressen_Leonberg_ohne_Garagen.xls.xlsx
+places/Leonberg/ignored_addresses.backup.csv
+places/*/missing_addresses.osm
+places/*/addresses_to_ignore.csv
+places/*/reference_addresses.csv
+places/*/street_ordered_html_summary.html
+places/*/missing_and_surplus.kml
+places/*/mapped_addresses.csv
+addresses.osm
+street_ordered_html_summary.html
+tests/20200522_Leonberg_mapped.csv
+tests/reference_addresses.csv
+tests/keeper_addresses_to_be_ignored_different_reason.csv
+tests/keeper_addresses_to_be_ignored_not_anymore.csv
+hidden_venv
+.idea

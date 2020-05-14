@@ -1,0 +1,10 @@
+{
+  "version": 0,
+  "name": "Kanton Basel-Stadt",
+  "osm_entity_id": 1699639,
+  "default_location": {
+    "latitude": 47.6,
+    "longitude": 7.6
+  },
+  "allow_import": true
+}

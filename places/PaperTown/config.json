@@ -1,0 +1,10 @@
+{
+  "version": 0,
+  "name": "Paper Town (demo data for development)",
+  "osm_entity_id": -1,
+  "default_location": {
+    "latitude": 42.0,
+    "longitude": 42.0
+  },
+  "allow_import": true
+}

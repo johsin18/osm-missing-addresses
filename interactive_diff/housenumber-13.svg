@@ -1,0 +1,26 @@
+<svg width="280" height="280" viewBox="200 55 280 280" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Deutsches Emaille-Hausnummernschild mit der Nummer 13</title>
+<desc>Ein quadratisches Emaille-Schild mit Glanzeffekt: weiße Zahl 13 in Serifenschrift mit Versalziffern auf einer gemeinsamen Grundlinie, auf blauem Grund mit weißem Rand.</desc>
+<defs>
+<linearGradient id="emailleGlanz" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#3a5f95"/>
+<stop offset="45%" stop-color="#1a3a6b"/>
+<stop offset="100%" stop-color="#122c54"/>
+</linearGradient>
+<clipPath id="platteClip">
+<rect x="200" y="55" width="280" height="280" rx="16"/>
+</clipPath>
+</defs>
+<rect x="200" y="55" width="280" height="280" rx="16" fill="url(#emailleGlanz)"/>
+<g clip-path="url(#platteClip)">
+<ellipse cx="300" cy="70" rx="240" ry="90" fill="#ffffff" opacity="0.14"/>
+<ellipse cx="260" cy="95" rx="120" ry="30" fill="#ffffff" opacity="0.10"/>
+</g>
+<rect x="200" y="55" width="280" height="280" rx="16" fill="none" stroke="#ffffff" stroke-width="10"/>
+<rect x="216" y="71" width="248" height="248" rx="9" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+<circle cx="228" cy="83" r="6.5" fill="#ffffff"/>
+<circle cx="452" cy="83" r="6.5" fill="#ffffff"/>
+<circle cx="228" cy="307" r="6.5" fill="#ffffff"/>
+<circle cx="452" cy="307" r="6.5" fill="#ffffff"/>
+<text x="336" y="199" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-variant-numeric="lining-nums" style="font-variant-numeric:lining-nums" font-size="240" font-weight="700">13</text>
+</svg>

@@ -1,0 +1,15 @@
+* add license file
+* proper classes, writer and reader into same class, with versioning support
+* proper name: AddressAuditor
+* file locking against concurrent updates
+* backup
+* OWASP
+* house number letters upper or lower case?
+=====
+* live statistics update
+* long-term statistics
+* feedback from server when ignoring
+* "minimum number of clicks"
+* bulk buttons for the whole street
+* deny direct import by option
+
