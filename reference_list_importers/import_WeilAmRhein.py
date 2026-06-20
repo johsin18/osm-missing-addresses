@@ -47,7 +47,8 @@ if __name__ == '__main__':
 
             try:
                 housenumber_str = build_housenumber(row['hnr'].strip(), row['adz'].strip())
-                address = Address(row['str'], Housenumber(housenumber_str))
+                street = row['str'].replace('Dr. Peter-Willmann-Allee', 'Dr.-Peter-Willmann-Allee')
+                address = Address(street, Housenumber(housenumber_str))
                 easting = float(row['ostwert'])
                 northing = float(row['nordwert'])
                 (lat, lon) = projection.project_to_latlon(easting, northing)
