@@ -39,7 +39,6 @@ class OverpassAddressListImport:
 
         :param String|Bytes query: The query string in Overpass QL
         :return: The parsed result
-        :rtype: overpy.Result
         """
         if not isinstance(query, bytes):
             query = query.encode("utf-8")
