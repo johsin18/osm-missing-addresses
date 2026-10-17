@@ -18,6 +18,8 @@ const linkAddNoteInOsmOrg = document.getElementById('linkAddNoteInOsmOrg');
 const showCoordinatesInApp = document.getElementById('showCoordinatesInApp');
 const linkLoadInJosm = document.getElementById('linkLoadInJosm');
 const linkAddInJosm = document.getElementById('linkAddInJosm');
+const ignoreMissingButtons = document.getElementById('ignoreMissingButtons');
+const ignoreSurplusButtons = document.getElementById('ignoreSurplusButtons');
 const customReasonButton = document.getElementById('customReasonButton');
 const customReasonInput = document.getElementById('customReasonInput');
 let primitiveReference = null;
@@ -92,6 +94,10 @@ mainTable.addEventListener('click', e => {
     streetName = streetNameElement.textContent;
     housenumber = selectedAddress.textContent;
     exists = (selectedAddress instanceof AddressSurplus);
+
+    // Matches cannot be ignored, so they get neither of the reason lists
+    ignoreMissingButtons.style.display = (selectedAddress instanceof AddressMissing) ? 'block' : 'none';
+    ignoreSurplusButtons.style.display = (selectedAddress instanceof AddressSurplus) ? 'block' : 'none';
 
     selectIgnoreReason();
 
