@@ -9,7 +9,7 @@ Software Design Decisions
 
 * As the size of data is limited, regular file system files suffice, no database is used.  This simplifies permission management, backup, and the like.
 
-* Do use JavaScript for the UI, transferring only the minimally needed information per address, and costly reload of the document (as would be a HTTP request providing a new document each time).
+* Do use JavaScript for the UI, transferring only the minimally needed information per address, and avoid costly reloads of the document (as would be a HTTP request providing a new document each time).
 
 * Use Web Components to keep the generated HTML code extremely compact (less than 75 bytes per address including coordinates).
 
